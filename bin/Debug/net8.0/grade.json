@@ -1,0 +1,83 @@
+[
+  {
+    "code": "INFO-3138",
+    "evaluations": [
+      {
+        "description": "Project 1",
+        "weight": 15,
+        "outOf": 50,
+        "earnedMarks": 46.5
+      },
+      {
+        "description": "Quiz 1",
+        "weight": 2,
+        "outOf": 5,
+        "earnedMarks": 4.0
+      },
+      {
+        "description": "Midterm Test",
+        "weight": 25,
+        "outOf": 45,
+        "earnedMarks": 29.0
+      },
+      {
+        "description": "Final Exam",
+        "weight": 40,
+        "outOf": 100,
+        "earnedMarks": null
+      }
+    ]
+  },
+  {
+    "code": "COMP-1234",
+    "evaluations": [
+      {
+        "description": "Assignment 1",
+        "weight": 20,
+        "outOf": 100,
+        "earnedMarks": 85
+      },
+      {
+        "description": "Midterm Exam",
+        "weight": 30,
+        "outOf": 100,
+        "earnedMarks": 78
+      },
+      {
+        "description": "Final Project",
+        "weight": 50,
+        "outOf": 200,
+        "earnedMarks": 165
+      }
+    ]
+  },
+  {
+    "code": "MATH-2345",
+    "evaluations": [
+      {
+        "description": "Quiz 1",
+        "weight": 10,
+        "outOf": 20,
+        "earnedMarks": 18
+      },
+      {
+        "description": "Quiz 2",
+        "weight": 10,
+        "outOf": 20,
+        "earnedMarks": 16
+      },
+      {
+        "description": "Midterm",
+        "weight": 30,
+        "outOf": 80,
+        "earnedMarks": 72
+      },
+      {
+        "description": "Final Exam",
+        "weight": 50,
+        "outOf": 100,
+        "earnedMarks": null
+      }
+    ]
+  }
+]

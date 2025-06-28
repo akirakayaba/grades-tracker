@@ -1,0 +1,62 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$defs": {
+    "Evaluation": {
+      "type": "object",
+      "required": ["description", "weight", "outOf", "earnedMarks"],
+      "additionalProperties": false,
+      "properties": {
+        "description": {
+          "type": "string"
+        },
+        "weight": {
+          "type": "number",
+          "description": "The % of the course mark attributed to the evaluation",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "outOf": {
+          "type": "integer",
+          "description": "The number of marks that represents a perfect score on the evaluation",
+          "minimum": 0
+        },
+        "earnedMarks": {
+          "description": "The student's score on the evaluation",
+          "oneOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "Course": {
+      "type": "object",
+      "required": ["code"],
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "type": "string",
+          "description": "A course code",
+          "pattern": "^[A-Z]{4}-\\d{4}$"
+        },
+        "evaluations": {
+          "type": "array",
+          "description": "A collection of evaluation objects",
+          "items": {
+            "$ref": "#/$defs/Evaluation"
+          }
+        }
+      }
+    }
+  },
+  "type": "array",
+  "description": "Array of course objects for grades-related information",
+  "items": {
+    "$ref": "#/$defs/Course"
+  }
+}
